@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-30T13:53:08",
-  "mission_count": 4,
+  "last_updated": "2026-11-30T14:12:04",
+  "mission_count": 5,
   "missions": [
     {
       "ref_name": "MIS-edb97",
@@ -319,8 +319,8 @@
     {
       "ref_name": "MIS-9439f",
       "target": 1000,
-      "filled": 455,
-      "fill_pct": 45.5,
+      "filled": 456,
+      "fill_pct": 45.6,
       "ir": "65.7",
       "loi": "5.5",
       "launch_date": "2026-11-19 16:28:16",
@@ -411,15 +411,15 @@
             {
               "label": "Graduate or professional degree",
               "target": 500,
-              "filled": 137,
-              "needed": 363,
-              "fill_pct": 27.4,
+              "filled": 138,
+              "needed": 362,
+              "fill_pct": 27.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 363,
-              "open_to_max": 363
+              "needed_to_min": 362,
+              "open_to_max": 362
             },
             {
               "label": "I prefer not to answer",
@@ -455,15 +455,15 @@
             {
               "label": "Employed part-time",
               "target": 250,
-              "filled": 152,
-              "needed": 98,
-              "fill_pct": 60.8,
+              "filled": 153,
+              "needed": 97,
+              "fill_pct": 61.2,
               "is_paused": false,
               "is_range": true,
               "min_target": 200,
               "max_target": 300,
-              "needed_to_min": 48,
-              "open_to_max": 148
+              "needed_to_min": 47,
+              "open_to_max": 147
             },
             {
               "label": "Self-employed",
@@ -655,15 +655,15 @@
             {
               "label": "$150,000 or more",
               "target": 330,
-              "filled": 130,
-              "needed": 200,
-              "fill_pct": 39.4,
+              "filled": 131,
+              "needed": 199,
+              "fill_pct": 39.7,
               "is_paused": false,
               "is_range": true,
               "min_target": 280,
               "max_target": 380,
-              "needed_to_min": 150,
-              "open_to_max": 250
+              "needed_to_min": 149,
+              "open_to_max": 249
             },
             {
               "label": "I prefer not to answer",
@@ -712,15 +712,15 @@
             {
               "label": "South",
               "target": 250,
-              "filled": 178,
-              "needed": 72,
-              "fill_pct": 71.2,
+              "filled": 179,
+              "needed": 71,
+              "fill_pct": 71.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 72,
-              "open_to_max": 72
+              "needed_to_min": 71,
+              "open_to_max": 71
             },
             {
               "label": "West",
@@ -1183,6 +1183,63 @@
               "max_target": 0,
               "needed_to_min": 12,
               "open_to_max": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref_name": "MIS-f9b8c",
+      "target": 100,
+      "filled": 0,
+      "fill_pct": 0.0,
+      "ir": "0",
+      "loi": "18.5",
+      "launch_date": "2026-11-30 19:08:50",
+      "oof": "12/30/2026",
+      "status": "behind",
+      "quotas": [
+        {
+          "group": "Thinking about the Philadelphia No Bake Cheesecake Filling you purchased and personally consumed in the past 6 months, which size(s) did you buy? See product images for reference.",
+          "cells": [
+            {
+              "label": "12oz tub",
+              "target": 50,
+              "filled": 0,
+              "needed": 50,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 50,
+              "open_to_max": 50
+            },
+            {
+              "label": "24oz tub",
+              "target": 50,
+              "filled": 0,
+              "needed": 50,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 50,
+              "open_to_max": 50
+            },
+            {
+              "label": "Not sure of the size",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
             }
           ]
         }

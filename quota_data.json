@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T20:31:56",
+  "last_updated": "2026-11-30T20:51:10",
   "mission_count": 9,
   "missions": [
     {
@@ -321,7 +321,7 @@
       "target": 1000,
       "filled": 463,
       "fill_pct": 46.3,
-      "ir": "65.7",
+      "ir": "65.6",
       "loi": "5.5",
       "launch_date": "2026-11-19 16:28:16",
       "oof": "1/18/2027",
@@ -825,9 +825,9 @@
     {
       "ref_name": "MIS-f9b8c",
       "target": 100,
-      "filled": 73,
-      "fill_pct": 73.0,
-      "ir": "16.9",
+      "filled": 78,
+      "fill_pct": 78.0,
+      "ir": "16.3",
       "loi": "18.5",
       "launch_date": "2026-11-30 19:08:50",
       "oof": "12/30/2026",
@@ -839,6 +839,19 @@
             {
               "label": "12oz tub",
               "target": 50,
+              "filled": 40,
+              "needed": 10,
+              "fill_pct": 80.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 10,
+              "open_to_max": 10
+            },
+            {
+              "label": "24oz tub",
+              "target": 50,
               "filled": 38,
               "needed": 12,
               "fill_pct": 76.0,
@@ -848,19 +861,6 @@
               "max_target": 0,
               "needed_to_min": 12,
               "open_to_max": 12
-            },
-            {
-              "label": "24oz tub",
-              "target": 50,
-              "filled": 35,
-              "needed": 15,
-              "fill_pct": 70.0,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 15,
-              "open_to_max": 15
             },
             {
               "label": "Not sure of the size",
@@ -882,8 +882,8 @@
     {
       "ref_name": "MIS-aeefc",
       "target": 1000,
-      "filled": 989,
-      "fill_pct": 98.9,
+      "filled": 991,
+      "fill_pct": 99.1,
       "ir": "100",
       "loi": "2",
       "launch_date": "2026-11-30 20:52:57",
@@ -930,8 +930,8 @@
     {
       "ref_name": "MIS-c0cac",
       "target": 300,
-      "filled": 2,
-      "fill_pct": 0.7,
+      "filled": 91,
+      "fill_pct": 30.3,
       "ir": "100",
       "loi": "5.5",
       "launch_date": "2026-11-30 21:48:46",

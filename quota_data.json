@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-02T17:21:07",
-  "mission_count": 14,
+  "last_updated": "2026-12-02T17:40:56",
+  "mission_count": 15,
   "missions": [
     {
       "ref_name": "MIS-edb97",
@@ -319,9 +319,9 @@
     {
       "ref_name": "MIS-9439f",
       "target": 1000,
-      "filled": 735,
-      "fill_pct": 73.5,
-      "ir": "64.5",
+      "filled": 738,
+      "fill_pct": 73.8,
+      "ir": "64.6",
       "loi": "5.5",
       "launch_date": "2026-11-19 16:28:16",
       "oof": "1/18/2027",
@@ -411,15 +411,15 @@
             {
               "label": "Graduate or professional degree",
               "target": 500,
-              "filled": 234,
-              "needed": 266,
-              "fill_pct": 46.8,
+              "filled": 237,
+              "needed": 263,
+              "fill_pct": 47.4,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 266,
-              "open_to_max": 266
+              "needed_to_min": 263,
+              "open_to_max": 263
             },
             {
               "label": "I prefer not to answer",
@@ -442,15 +442,15 @@
             {
               "label": "Employed full-time",
               "target": 250,
-              "filled": 516,
+              "filled": 519,
               "needed": 0,
-              "fill_pct": 206.4,
+              "fill_pct": 207.6,
               "is_paused": false,
               "is_range": true,
               "min_target": 0,
               "max_target": 750,
               "needed_to_min": 0,
-              "open_to_max": 234
+              "open_to_max": 231
             },
             {
               "label": "Employed part-time",
@@ -642,28 +642,28 @@
             {
               "label": "$100,000 - $149,999",
               "target": 340,
-              "filled": 266,
-              "needed": 74,
-              "fill_pct": 78.2,
+              "filled": 268,
+              "needed": 72,
+              "fill_pct": 78.8,
               "is_paused": false,
               "is_range": true,
               "min_target": 290,
               "max_target": 390,
-              "needed_to_min": 24,
-              "open_to_max": 124
+              "needed_to_min": 22,
+              "open_to_max": 122
             },
             {
               "label": "$150,000 or more",
               "target": 330,
-              "filled": 231,
-              "needed": 99,
-              "fill_pct": 70.0,
+              "filled": 232,
+              "needed": 98,
+              "fill_pct": 70.3,
               "is_paused": false,
               "is_range": true,
               "min_target": 280,
               "max_target": 380,
-              "needed_to_min": 49,
-              "open_to_max": 149
+              "needed_to_min": 48,
+              "open_to_max": 148
             },
             {
               "label": "I prefer not to answer",
@@ -686,28 +686,28 @@
             {
               "label": "Northeast",
               "target": 250,
-              "filled": 195,
-              "needed": 55,
-              "fill_pct": 78.0,
+              "filled": 197,
+              "needed": 53,
+              "fill_pct": 78.8,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 55,
-              "open_to_max": 55
+              "needed_to_min": 53,
+              "open_to_max": 53
             },
             {
               "label": "Midwest",
               "target": 250,
-              "filled": 156,
-              "needed": 94,
-              "fill_pct": 62.4,
+              "filled": 157,
+              "needed": 93,
+              "fill_pct": 62.8,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 94,
-              "open_to_max": 94
+              "needed_to_min": 93,
+              "open_to_max": 93
             },
             {
               "label": "South",
@@ -823,6 +823,63 @@
       ]
     },
     {
+      "ref_name": "MIS-f9b8c",
+      "target": 100,
+      "filled": 88,
+      "fill_pct": 88.0,
+      "ir": "9.9",
+      "loi": "18.5",
+      "launch_date": "2026-11-30 19:08:50",
+      "oof": "12/30/2026",
+      "status": "on_track",
+      "quotas": [
+        {
+          "group": "Thinking about the Philadelphia No Bake Cheesecake Filling you purchased and personally consumed in the past 6 months, which size(s) did you buy? See product images for reference.",
+          "cells": [
+            {
+              "label": "12oz tub",
+              "target": 50,
+              "filled": 45,
+              "needed": 5,
+              "fill_pct": 90.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 5,
+              "open_to_max": 5
+            },
+            {
+              "label": "24oz tub",
+              "target": 50,
+              "filled": 43,
+              "needed": 7,
+              "fill_pct": 86.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 7,
+              "open_to_max": 7
+            },
+            {
+              "label": "Not sure of the size",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
       "ref_name": "MIS-aeefc",
       "target": 1000,
       "filled": 991,
@@ -861,9 +918,9 @@
     {
       "ref_name": "MIS-761f5",
       "target": 1000,
-      "filled": 995,
-      "fill_pct": 99.5,
-      "ir": "84",
+      "filled": 999,
+      "fill_pct": 99.9,
+      "ir": "84.1",
       "loi": "14",
       "launch_date": "2026-12-01 17:34:24",
       "oof": "12/15/2026",
@@ -888,15 +945,15 @@
             {
               "label": "42 - 65",
               "target": 500,
-              "filled": 494,
-              "needed": 6,
-              "fill_pct": 98.8,
+              "filled": 498,
+              "needed": 2,
+              "fill_pct": 99.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 6,
-              "open_to_max": 6
+              "needed_to_min": 2,
+              "open_to_max": 2
             }
           ]
         },
@@ -906,15 +963,15 @@
             {
               "label": "Wisconsin",
               "target": 500,
-              "filled": 494,
-              "needed": 6,
-              "fill_pct": 98.8,
+              "filled": 498,
+              "needed": 2,
+              "fill_pct": 99.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 6,
-              "open_to_max": 6
+              "needed_to_min": 2,
+              "open_to_max": 2
             },
             {
               "label": "Minnesota",
@@ -1027,9 +1084,9 @@
     {
       "ref_name": "MIS-0c2be",
       "target": 1650,
-      "filled": 380,
-      "fill_pct": 23.0,
-      "ir": "22.9",
+      "filled": 431,
+      "fill_pct": 26.1,
+      "ir": "23.6",
       "loi": "11.5",
       "launch_date": "2026-12-01 19:49:46",
       "oof": "12/31/2026",
@@ -1041,80 +1098,80 @@
             {
               "label": "18 - 34 | Female",
               "target": 108,
-              "filled": 33,
-              "needed": 75,
-              "fill_pct": 30.6,
+              "filled": 40,
+              "needed": 68,
+              "fill_pct": 37.0,
               "is_paused": false,
               "is_range": true,
               "min_target": 0,
               "max_target": 272,
               "needed_to_min": 0,
-              "open_to_max": 239
+              "open_to_max": 232
             },
             {
               "label": "18 - 34 | Male",
               "target": 108,
-              "filled": 70,
-              "needed": 38,
-              "fill_pct": 64.8,
+              "filled": 80,
+              "needed": 28,
+              "fill_pct": 74.1,
               "is_paused": false,
               "is_range": true,
               "min_target": 0,
               "max_target": 272,
               "needed_to_min": 0,
-              "open_to_max": 202
+              "open_to_max": 192
             },
             {
               "label": "35 - 49 | Female",
               "target": 273,
-              "filled": 67,
-              "needed": 206,
-              "fill_pct": 24.5,
+              "filled": 75,
+              "needed": 198,
+              "fill_pct": 27.5,
               "is_paused": false,
               "is_range": true,
               "min_target": 107,
               "max_target": 437,
-              "needed_to_min": 40,
-              "open_to_max": 370
+              "needed_to_min": 32,
+              "open_to_max": 362
             },
             {
               "label": "35 - 49 | Male",
               "target": 273,
-              "filled": 111,
-              "needed": 162,
-              "fill_pct": 40.7,
+              "filled": 126,
+              "needed": 147,
+              "fill_pct": 46.2,
               "is_paused": false,
               "is_range": true,
               "min_target": 107,
               "max_target": 437,
               "needed_to_min": 0,
-              "open_to_max": 326
+              "open_to_max": 311
             },
             {
               "label": "50 - 75 | Female",
               "target": 446,
-              "filled": 47,
-              "needed": 399,
-              "fill_pct": 10.5,
+              "filled": 53,
+              "needed": 393,
+              "fill_pct": 11.9,
               "is_paused": false,
               "is_range": true,
               "min_target": 280,
               "max_target": 610,
-              "needed_to_min": 233,
-              "open_to_max": 563
+              "needed_to_min": 227,
+              "open_to_max": 557
             },
             {
               "label": "50 - 75 | Male",
               "target": 446,
-              "filled": 52,
-              "needed": 394,
-              "fill_pct": 11.7,
+              "filled": 57,
+              "needed": 389,
+              "fill_pct": 12.8,
               "is_paused": false,
               "is_range": true,
               "min_target": 280,
               "max_target": 610,
-              "needed_to_min": 228,
-              "open_to_max": 558
+              "needed_to_min": 223,
+              "open_to_max": 553
             }
           ]
         }
@@ -1271,9 +1328,9 @@
     {
       "ref_name": "MIS-3c175",
       "target": 1000,
-      "filled": 47,
-      "fill_pct": 4.7,
-      "ir": "34.1",
+      "filled": 48,
+      "fill_pct": 4.8,
+      "ir": "34.5",
       "loi": "11",
       "launch_date": "2026-12-02 15:16:09",
       "oof": "12/16/2026",
@@ -1298,15 +1355,15 @@
             {
               "label": "55 - 74",
               "target": 500,
-              "filled": 19,
-              "needed": 481,
-              "fill_pct": 3.8,
+              "filled": 20,
+              "needed": 480,
+              "fill_pct": 4.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 481,
-              "open_to_max": 481
+              "needed_to_min": 480,
+              "open_to_max": 480
             }
           ]
         },
@@ -1316,15 +1373,15 @@
             {
               "label": "Female",
               "target": 500,
-              "filled": 19,
-              "needed": 481,
-              "fill_pct": 3.8,
+              "filled": 20,
+              "needed": 480,
+              "fill_pct": 4.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 481,
-              "open_to_max": 481
+              "needed_to_min": 480,
+              "open_to_max": 480
             },
             {
               "label": "Male",
@@ -1360,15 +1417,15 @@
             {
               "label": "SVOD Only",
               "target": 500,
-              "filled": 18,
-              "needed": 482,
-              "fill_pct": 3.6,
+              "filled": 19,
+              "needed": 481,
+              "fill_pct": 3.8,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 482,
-              "open_to_max": 482
+              "needed_to_min": 481,
+              "open_to_max": 481
             },
             {
               "label": "Live Only",
@@ -1416,9 +1473,9 @@
     {
       "ref_name": "MIS-2cd9c",
       "target": 1000,
-      "filled": 0,
-      "fill_pct": 0.0,
-      "ir": "0",
+      "filled": 2,
+      "fill_pct": 0.2,
+      "ir": "50",
       "loi": "2",
       "launch_date": "2026-12-02 21:49:38",
       "oof": "12/16/2026",
@@ -1440,9 +1497,9 @@
     {
       "ref_name": "MIS-164fb",
       "target": 900,
-      "filled": 0,
-      "fill_pct": 0.0,
-      "ir": "0",
+      "filled": 1,
+      "fill_pct": 0.1,
+      "ir": "100",
       "loi": "3.5",
       "launch_date": "2026-12-02 21:54:36",
       "oof": "12/16/2026",

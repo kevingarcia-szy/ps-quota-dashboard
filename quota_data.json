@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T14:06:03",
+  "last_updated": "2026-12-05T14:25:34",
   "mission_count": 8,
   "missions": [
     {
@@ -994,13 +994,13 @@
     {
       "ref_name": "MIS-91470",
       "target": 1000,
-      "filled": 441,
-      "fill_pct": 44.1,
-      "ir": "30.2",
+      "filled": 563,
+      "fill_pct": 56.3,
+      "ir": "30.4",
       "loi": "6",
       "launch_date": "2026-12-04 22:27:50",
       "oof": "12/18/2026",
-      "status": "behind",
+      "status": "watch",
       "quotas": [
         {
           "group": "Age x Gender",
@@ -1008,106 +1008,106 @@
             {
               "label": "18-24 | Female",
               "target": 70,
-              "filled": 41,
-              "needed": 29,
-              "fill_pct": 58.6,
+              "filled": 54,
+              "needed": 16,
+              "fill_pct": 77.1,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 29,
-              "open_to_max": 29
+              "needed_to_min": 16,
+              "open_to_max": 16
             },
             {
               "label": "18-24 | Male",
               "target": 80,
-              "filled": 26,
-              "needed": 54,
-              "fill_pct": 32.5,
+              "filled": 27,
+              "needed": 53,
+              "fill_pct": 33.8,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 54,
-              "open_to_max": 54
+              "needed_to_min": 53,
+              "open_to_max": 53
             },
             {
               "label": "25-34 | Female",
               "target": 110,
-              "filled": 42,
-              "needed": 68,
-              "fill_pct": 38.2,
+              "filled": 51,
+              "needed": 59,
+              "fill_pct": 46.4,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 68,
-              "open_to_max": 68
+              "needed_to_min": 59,
+              "open_to_max": 59
             },
             {
               "label": "25-34 | Male",
               "target": 110,
-              "filled": 60,
-              "needed": 50,
+              "filled": 74,
+              "needed": 36,
+              "fill_pct": 67.3,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 36,
+              "open_to_max": 36
+            },
+            {
+              "label": "35-54 | Female",
+              "target": 200,
+              "filled": 109,
+              "needed": 91,
               "fill_pct": 54.5,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 50,
-              "open_to_max": 50
-            },
-            {
-              "label": "35-54 | Female",
-              "target": 200,
-              "filled": 85,
-              "needed": 115,
-              "fill_pct": 42.5,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 115,
-              "open_to_max": 115
+              "needed_to_min": 91,
+              "open_to_max": 91
             },
             {
               "label": "35-54 | Male",
               "target": 200,
-              "filled": 106,
-              "needed": 94,
-              "fill_pct": 53.0,
+              "filled": 145,
+              "needed": 55,
+              "fill_pct": 72.5,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 94,
-              "open_to_max": 94
+              "needed_to_min": 55,
+              "open_to_max": 55
             },
             {
               "label": "55-65 | Female",
               "target": 120,
-              "filled": 33,
-              "needed": 87,
-              "fill_pct": 27.5,
+              "filled": 42,
+              "needed": 78,
+              "fill_pct": 35.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 87,
-              "open_to_max": 87
+              "needed_to_min": 78,
+              "open_to_max": 78
             },
             {
               "label": "55-65 | Male",
               "target": 110,
-              "filled": 48,
-              "needed": 62,
-              "fill_pct": 43.6,
+              "filled": 61,
+              "needed": 49,
+              "fill_pct": 55.5,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 62,
-              "open_to_max": 62
+              "needed_to_min": 49,
+              "open_to_max": 49
             }
           ]
         }
@@ -1116,9 +1116,9 @@
     {
       "ref_name": "MIS-05e95",
       "target": 1000,
-      "filled": 841,
-      "fill_pct": 84.1,
-      "ir": "53.2",
+      "filled": 879,
+      "fill_pct": 87.9,
+      "ir": "49.4",
       "loi": "4.5",
       "launch_date": "2026-12-05 0:07:11",
       "oof": "12/19/2026",
@@ -1130,22 +1130,22 @@
             {
               "label": "McVitie's Purchasers",
               "target": 300,
-              "filled": 134,
-              "needed": 166,
-              "fill_pct": 44.7,
+              "filled": 151,
+              "needed": 149,
+              "fill_pct": 50.3,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 166,
-              "open_to_max": 166
+              "needed_to_min": 149,
+              "open_to_max": 149
             },
             {
               "label": "Specialty Cookie Category",
               "target": 700,
-              "filled": 712,
+              "filled": 728,
               "needed": 0,
-              "fill_pct": 101.7,
+              "fill_pct": 104.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,

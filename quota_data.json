@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T09:15:26",
+  "last_updated": "2026-12-06T09:34:50",
   "mission_count": 8,
   "missions": [
     {
@@ -982,8 +982,8 @@
     {
       "ref_name": "MIS-c3157",
       "target": 400,
-      "filled": 380,
-      "fill_pct": 95.0,
+      "filled": 381,
+      "fill_pct": 95.2,
       "ir": "48",
       "loi": "4.5",
       "launch_date": "2026-12-03 16:27:42",
@@ -994,9 +994,9 @@
     {
       "ref_name": "MIS-91470",
       "target": 1000,
-      "filled": 956,
-      "fill_pct": 95.6,
-      "ir": "29.1",
+      "filled": 990,
+      "fill_pct": 99.0,
+      "ir": "29.2",
       "loi": "6",
       "launch_date": "2026-12-04 22:27:50",
       "oof": "12/18/2026",
@@ -1021,54 +1021,54 @@
             {
               "label": "18-24 | Male",
               "target": 80,
-              "filled": 64,
-              "needed": 16,
-              "fill_pct": 80.0,
+              "filled": 72,
+              "needed": 8,
+              "fill_pct": 90.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 16,
-              "open_to_max": 16
+              "needed_to_min": 8,
+              "open_to_max": 8
             },
             {
               "label": "25-34 | Female",
               "target": 110,
-              "filled": 108,
-              "needed": 2,
-              "fill_pct": 98.2,
+              "filled": 110,
+              "needed": 0,
+              "fill_pct": 100.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 2,
-              "open_to_max": 2
+              "needed_to_min": 0,
+              "open_to_max": 0
             },
             {
               "label": "25-34 | Male",
               "target": 110,
-              "filled": 107,
-              "needed": 3,
-              "fill_pct": 97.3,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 3,
-              "open_to_max": 3
-            },
-            {
-              "label": "35-54 | Female",
-              "target": 200,
-              "filled": 199,
+              "filled": 109,
               "needed": 1,
-              "fill_pct": 99.5,
+              "fill_pct": 99.1,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
               "needed_to_min": 1,
               "open_to_max": 1
+            },
+            {
+              "label": "35-54 | Female",
+              "target": 200,
+              "filled": 203,
+              "needed": 0,
+              "fill_pct": 101.5,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
             },
             {
               "label": "35-54 | Male",
@@ -1086,28 +1086,28 @@
             {
               "label": "55-65 | Female",
               "target": 120,
-              "filled": 99,
-              "needed": 21,
-              "fill_pct": 82.5,
+              "filled": 112,
+              "needed": 8,
+              "fill_pct": 93.3,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 21,
-              "open_to_max": 21
+              "needed_to_min": 8,
+              "open_to_max": 8
             },
             {
               "label": "55-65 | Male",
               "target": 110,
-              "filled": 109,
-              "needed": 1,
-              "fill_pct": 99.1,
+              "filled": 115,
+              "needed": 0,
+              "fill_pct": 104.5,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 1,
-              "open_to_max": 1
+              "needed_to_min": 0,
+              "open_to_max": 0
             }
           ]
         }

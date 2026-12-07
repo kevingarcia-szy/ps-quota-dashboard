@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T15:04:39",
+  "last_updated": "2026-12-07T15:24:10",
   "mission_count": 4,
   "missions": [
     {
@@ -402,7 +402,7 @@
     {
       "ref_name": "MIS-0c2be",
       "target": 1650,
-      "filled": 1493,
+      "filled": 1494,
       "fill_pct": 90.5,
       "ir": "23.6",
       "loi": "11.5",
@@ -414,9 +414,9 @@
     {
       "ref_name": "MIS-b0f76",
       "target": 1000,
-      "filled": 0,
-      "fill_pct": 0.0,
-      "ir": "0",
+      "filled": 1,
+      "fill_pct": 0.1,
+      "ir": "100",
       "loi": "4.5",
       "launch_date": "2026-12-07 18:45:21",
       "oof": "12/21/2026",
@@ -441,15 +441,15 @@
             {
               "label": "Male",
               "target": 500,
-              "filled": 0,
-              "needed": 500,
-              "fill_pct": 0.0,
+              "filled": 1,
+              "needed": 499,
+              "fill_pct": 0.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 500,
-              "open_to_max": 500
+              "needed_to_min": 499,
+              "open_to_max": 499
             }
           ]
         }

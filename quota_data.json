@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T13:46:28",
-  "mission_count": 4,
+  "last_updated": "2026-12-07T14:06:06",
+  "mission_count": 5,
   "missions": [
     {
       "ref_name": "MIS-edb97",
@@ -402,8 +402,8 @@
     {
       "ref_name": "MIS-0c2be",
       "target": 1650,
-      "filled": 1475,
-      "fill_pct": 89.4,
+      "filled": 1479,
+      "fill_pct": 89.6,
       "ir": "23.5",
       "loi": "11.5",
       "launch_date": "2026-12-01 19:49:46",
@@ -463,6 +463,50 @@
               "max_target": 0,
               "needed_to_min": 0,
               "open_to_max": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ref_name": "MIS-b0f76",
+      "target": 1000,
+      "filled": 0,
+      "fill_pct": 0.0,
+      "ir": "0",
+      "loi": "4.5",
+      "launch_date": "2026-12-07 18:45:21",
+      "oof": "12/21/2026",
+      "status": "behind",
+      "quotas": [
+        {
+          "group": "Gender",
+          "cells": [
+            {
+              "label": "Female",
+              "target": 500,
+              "filled": 0,
+              "needed": 500,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 500,
+              "open_to_max": 500
+            },
+            {
+              "label": "Male",
+              "target": 500,
+              "filled": 0,
+              "needed": 500,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 500,
+              "open_to_max": 500
             }
           ]
         }

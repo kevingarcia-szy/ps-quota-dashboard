@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T12:47:27",
-  "mission_count": 5,
+  "last_updated": "2026-12-07T13:07:08",
+  "mission_count": 4,
   "missions": [
     {
       "ref_name": "MIS-edb97",
@@ -402,159 +402,14 @@
     {
       "ref_name": "MIS-0c2be",
       "target": 1650,
-      "filled": 1472,
-      "fill_pct": 89.2,
+      "filled": 1474,
+      "fill_pct": 89.3,
       "ir": "23.5",
       "loi": "11.5",
       "launch_date": "2026-12-01 19:49:46",
       "oof": "1/3/2027",
       "status": "on_track",
       "quotas": []
-    },
-    {
-      "ref_name": "MIS-3c175",
-      "target": 1000,
-      "filled": 905,
-      "fill_pct": 90.5,
-      "ir": "36.3",
-      "loi": "11",
-      "launch_date": "2026-12-02 15:16:09",
-      "oof": "12/16/2026",
-      "status": "on_track",
-      "quotas": [
-        {
-          "group": "Age",
-          "cells": [
-            {
-              "label": "35 - 54",
-              "target": 500,
-              "filled": 499,
-              "needed": 1,
-              "fill_pct": 99.8,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 1,
-              "open_to_max": 1
-            },
-            {
-              "label": "55 - 74",
-              "target": 500,
-              "filled": 406,
-              "needed": 94,
-              "fill_pct": 81.2,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 94,
-              "open_to_max": 94
-            }
-          ]
-        },
-        {
-          "group": "Gender",
-          "cells": [
-            {
-              "label": "Female",
-              "target": 500,
-              "filled": 499,
-              "needed": 1,
-              "fill_pct": 99.8,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 1,
-              "open_to_max": 1
-            },
-            {
-              "label": "Male",
-              "target": 500,
-              "filled": 406,
-              "needed": 94,
-              "fill_pct": 81.2,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 94,
-              "open_to_max": 94
-            }
-          ]
-        },
-        {
-          "group": "Live vs. SVOD",
-          "cells": [
-            {
-              "label": "Live + SVOD",
-              "target": 500,
-              "filled": 499,
-              "needed": 1,
-              "fill_pct": 99.8,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 1,
-              "open_to_max": 1
-            },
-            {
-              "label": "SVOD Only",
-              "target": 500,
-              "filled": 406,
-              "needed": 94,
-              "fill_pct": 81.2,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 94,
-              "open_to_max": 94
-            },
-            {
-              "label": "Live Only",
-              "target": 0,
-              "filled": 0,
-              "needed": 0,
-              "fill_pct": 0,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 0,
-              "open_to_max": 0
-            },
-            {
-              "label": "None",
-              "target": 0,
-              "filled": 0,
-              "needed": 0,
-              "fill_pct": 0,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 0,
-              "open_to_max": 0
-            },
-            {
-              "label": "None of the above",
-              "target": 0,
-              "filled": 0,
-              "needed": 0,
-              "fill_pct": 0,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 0,
-              "open_to_max": 0
-            }
-          ]
-        }
-      ]
     },
     {
       "ref_name": "MIS-05e95",

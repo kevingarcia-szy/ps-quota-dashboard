@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T14:25:39",
-  "mission_count": 5,
+  "last_updated": "2026-12-07T14:45:11",
+  "mission_count": 4,
   "missions": [
     {
       "ref_name": "MIS-edb97",
@@ -402,71 +402,14 @@
     {
       "ref_name": "MIS-0c2be",
       "target": 1650,
-      "filled": 1490,
-      "fill_pct": 90.3,
+      "filled": 1493,
+      "fill_pct": 90.5,
       "ir": "23.6",
       "loi": "11.5",
       "launch_date": "2026-12-01 19:49:46",
       "oof": "1/3/2027",
       "status": "on_track",
       "quotas": []
-    },
-    {
-      "ref_name": "MIS-05e95",
-      "target": 1000,
-      "filled": 1000,
-      "fill_pct": 100.0,
-      "ir": "33.3",
-      "loi": "4.5",
-      "launch_date": "2026-12-05 0:07:11",
-      "oof": "12/20/2026",
-      "status": "on_track",
-      "quotas": [
-        {
-          "group": "McVitie's & Specialty Cookie Category Groups",
-          "cells": [
-            {
-              "label": "McVitie's Purchasers",
-              "target": 300,
-              "filled": 268,
-              "needed": 32,
-              "fill_pct": 89.3,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 32,
-              "open_to_max": 32
-            },
-            {
-              "label": "Specialty Cookie Category",
-              "target": 700,
-              "filled": 732,
-              "needed": 0,
-              "fill_pct": 104.6,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 0,
-              "open_to_max": 0
-            },
-            {
-              "label": "None of the above",
-              "target": 0,
-              "filled": 0,
-              "needed": 0,
-              "fill_pct": 0,
-              "is_paused": true,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 0,
-              "open_to_max": 0
-            }
-          ]
-        }
-      ]
     },
     {
       "ref_name": "MIS-b0f76",

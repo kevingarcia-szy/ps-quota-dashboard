@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T12:28:24",
-  "mission_count": 5,
+  "last_updated": "2026-12-08T12:48:22",
+  "mission_count": 6,
   "missions": [
     {
       "ref_name": "MIS-edb97",
@@ -402,8 +402,8 @@
     {
       "ref_name": "MIS-0c2be",
       "target": 1650,
-      "filled": 1527,
-      "fill_pct": 92.5,
+      "filled": 1531,
+      "fill_pct": 92.8,
       "ir": "23.5",
       "loi": "11.5",
       "launch_date": "2026-12-01 19:49:46",
@@ -414,9 +414,9 @@
     {
       "ref_name": "MIS-b0f76",
       "target": 1000,
-      "filled": 819,
-      "fill_pct": 81.9,
-      "ir": "46.8",
+      "filled": 837,
+      "fill_pct": 83.7,
+      "ir": "46.6",
       "loi": "4.5",
       "launch_date": "2026-12-07 18:45:21",
       "oof": "12/21/2026",
@@ -428,28 +428,28 @@
             {
               "label": "Female",
               "target": 500,
-              "filled": 385,
-              "needed": 115,
-              "fill_pct": 77.0,
+              "filled": 392,
+              "needed": 108,
+              "fill_pct": 78.4,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 115,
-              "open_to_max": 115
+              "needed_to_min": 108,
+              "open_to_max": 108
             },
             {
               "label": "Male",
               "target": 500,
-              "filled": 434,
-              "needed": 66,
-              "fill_pct": 86.8,
+              "filled": 446,
+              "needed": 54,
+              "fill_pct": 89.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 66,
-              "open_to_max": 66
+              "needed_to_min": 54,
+              "open_to_max": 54
             }
           ]
         }
@@ -464,6 +464,18 @@
       "loi": "4.5",
       "launch_date": "2026-12-08 16:59:00",
       "oof": "1/7/2027",
+      "status": "behind",
+      "quotas": []
+    },
+    {
+      "ref_name": "MIS-4059f",
+      "target": 100,
+      "filled": 0,
+      "fill_pct": 0.0,
+      "ir": "0",
+      "loi": "6.5",
+      "launch_date": "2026-12-08 17:21:49",
+      "oof": "12/22/2026",
       "status": "behind",
       "quotas": []
     }

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T11:49:00",
-  "mission_count": 4,
+  "last_updated": "2026-12-08T12:08:45",
+  "mission_count": 5,
   "missions": [
     {
       "ref_name": "MIS-edb97",
@@ -414,13 +414,13 @@
     {
       "ref_name": "MIS-b0f76",
       "target": 1000,
-      "filled": 793,
-      "fill_pct": 79.3,
+      "filled": 812,
+      "fill_pct": 81.2,
       "ir": "46.8",
       "loi": "4.5",
       "launch_date": "2026-12-07 18:45:21",
       "oof": "12/21/2026",
-      "status": "watch",
+      "status": "on_track",
       "quotas": [
         {
           "group": "Gender",
@@ -428,32 +428,44 @@
             {
               "label": "Female",
               "target": 500,
-              "filled": 372,
-              "needed": 128,
-              "fill_pct": 74.4,
+              "filled": 382,
+              "needed": 118,
+              "fill_pct": 76.4,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 128,
-              "open_to_max": 128
+              "needed_to_min": 118,
+              "open_to_max": 118
             },
             {
               "label": "Male",
               "target": 500,
-              "filled": 422,
-              "needed": 78,
-              "fill_pct": 84.4,
+              "filled": 430,
+              "needed": 70,
+              "fill_pct": 86.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 78,
-              "open_to_max": 78
+              "needed_to_min": 70,
+              "open_to_max": 70
             }
           ]
         }
       ]
+    },
+    {
+      "ref_name": "MIS-318db",
+      "target": 1000,
+      "filled": 0,
+      "fill_pct": 0.0,
+      "ir": "0",
+      "loi": "4.5",
+      "launch_date": "2026-12-08 16:59:00",
+      "oof": "1/7/2027",
+      "status": "behind",
+      "quotas": []
     }
   ]
 }

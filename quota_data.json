@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T22:02:42",
+  "last_updated": "2026-12-09T22:23:19",
   "mission_count": 10,
   "missions": [
     {
@@ -402,9 +402,9 @@
     {
       "ref_name": "MIS-4d1e4",
       "target": 500,
-      "filled": 4,
-      "fill_pct": 0.8,
-      "ir": "57.1",
+      "filled": 6,
+      "fill_pct": 1.2,
+      "ir": "54.5",
       "loi": "3",
       "launch_date": "2026-12-10 0:22:39",
       "oof": "12/24/2026",
@@ -472,7 +472,7 @@
       "target": 250,
       "filled": 4,
       "fill_pct": 1.6,
-      "ir": "80",
+      "ir": "57.1",
       "loi": "8.5",
       "launch_date": "2026-12-08 19:35:27",
       "oof": "12/22/2026",
@@ -482,8 +482,8 @@
     {
       "ref_name": "MIS-cc19b",
       "target": 1000,
-      "filled": 859,
-      "fill_pct": 85.9,
+      "filled": 860,
+      "fill_pct": 86.0,
       "ir": "47.9",
       "loi": "8",
       "launch_date": "2026-12-08 23:36:26",
@@ -509,15 +509,15 @@
             {
               "label": "None of the above",
               "target": 650,
-              "filled": 591,
-              "needed": 59,
-              "fill_pct": 90.9,
+              "filled": 592,
+              "needed": 58,
+              "fill_pct": 91.1,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 59,
-              "open_to_max": 59
+              "needed_to_min": 58,
+              "open_to_max": 58
             }
           ]
         },
@@ -527,15 +527,15 @@
             {
               "label": "Natural Brand",
               "target": 350,
-              "filled": 204,
-              "needed": 146,
-              "fill_pct": 58.3,
+              "filled": 205,
+              "needed": 145,
+              "fill_pct": 58.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 146,
-              "open_to_max": 146
+              "needed_to_min": 145,
+              "open_to_max": 145
             },
             {
               "label": "None of the above",
@@ -557,9 +557,9 @@
     {
       "ref_name": "MIS-f1b4d",
       "target": 1000,
-      "filled": 125,
-      "fill_pct": 12.5,
-      "ir": "43.7",
+      "filled": 135,
+      "fill_pct": 13.5,
+      "ir": "42.7",
       "loi": "8",
       "launch_date": "2026-12-09 22:03:14",
       "oof": "12/23/2026",
@@ -571,46 +571,15 @@
             {
               "label": "Amazon Shoppers",
               "target": 350,
-              "filled": 38,
-              "needed": 312,
-              "fill_pct": 10.9,
+              "filled": 42,
+              "needed": 308,
+              "fill_pct": 12.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 312,
-              "open_to_max": 312
-            },
-            {
-              "label": "None of the above",
-              "target": 650,
-              "filled": 85,
-              "needed": 565,
-              "fill_pct": 13.1,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 565,
-              "open_to_max": 565
-            }
-          ]
-        },
-        {
-          "group": "Natural Brand Buyers",
-          "cells": [
-            {
-              "label": "Natural Brand",
-              "target": 350,
-              "filled": 32,
-              "needed": 318,
-              "fill_pct": 9.1,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 318,
-              "open_to_max": 318
+              "needed_to_min": 308,
+              "open_to_max": 308
             },
             {
               "label": "None of the above",
@@ -626,14 +595,45 @@
               "open_to_max": 559
             }
           ]
+        },
+        {
+          "group": "Natural Brand Buyers",
+          "cells": [
+            {
+              "label": "Natural Brand",
+              "target": 350,
+              "filled": 35,
+              "needed": 315,
+              "fill_pct": 10.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 315,
+              "open_to_max": 315
+            },
+            {
+              "label": "None of the above",
+              "target": 650,
+              "filled": 98,
+              "needed": 552,
+              "fill_pct": 15.1,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 552,
+              "open_to_max": 552
+            }
+          ]
         }
       ]
     },
     {
       "ref_name": "MIS-f5292",
       "target": 1000,
-      "filled": 672,
-      "fill_pct": 67.2,
+      "filled": 673,
+      "fill_pct": 67.3,
       "ir": "100",
       "loi": "2.5",
       "launch_date": "2026-12-09 18:28:54",
@@ -685,15 +685,15 @@
             {
               "label": "60 - 99",
               "target": 250,
-              "filled": 128,
-              "needed": 122,
-              "fill_pct": 51.2,
+              "filled": 129,
+              "needed": 121,
+              "fill_pct": 51.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 122,
-              "open_to_max": 122
+              "needed_to_min": 121,
+              "open_to_max": 121
             }
           ]
         }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T21:21:31",
+  "last_updated": "2026-12-09T21:42:04",
   "mission_count": 10,
   "missions": [
     {
@@ -402,9 +402,9 @@
     {
       "ref_name": "MIS-4d1e4",
       "target": 500,
-      "filled": 1,
-      "fill_pct": 0.2,
-      "ir": "100",
+      "filled": 2,
+      "fill_pct": 0.4,
+      "ir": "66.7",
       "loi": "3",
       "launch_date": "2026-12-10 0:22:39",
       "oof": "12/24/2026",
@@ -470,9 +470,9 @@
     {
       "ref_name": "MIS-30713",
       "target": 250,
-      "filled": 3,
-      "fill_pct": 1.2,
-      "ir": "75",
+      "filled": 4,
+      "fill_pct": 1.6,
+      "ir": "80",
       "loi": "8.5",
       "launch_date": "2026-12-08 19:35:27",
       "oof": "12/22/2026",
@@ -484,7 +484,7 @@
       "target": 1000,
       "filled": 859,
       "fill_pct": 85.9,
-      "ir": "48",
+      "ir": "47.9",
       "loi": "8",
       "launch_date": "2026-12-08 23:36:26",
       "oof": "12/23/2026",
@@ -557,9 +557,9 @@
     {
       "ref_name": "MIS-f1b4d",
       "target": 1000,
-      "filled": 82,
-      "fill_pct": 8.2,
-      "ir": "41.6",
+      "filled": 105,
+      "fill_pct": 10.5,
+      "ir": "41.7",
       "loi": "8",
       "launch_date": "2026-12-09 22:03:14",
       "oof": "12/23/2026",
@@ -570,6 +570,37 @@
           "cells": [
             {
               "label": "Amazon Shoppers",
+              "target": 350,
+              "filled": 31,
+              "needed": 319,
+              "fill_pct": 8.9,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 319,
+              "open_to_max": 319
+            },
+            {
+              "label": "None of the above",
+              "target": 650,
+              "filled": 73,
+              "needed": 577,
+              "fill_pct": 11.2,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 577,
+              "open_to_max": 577
+            }
+          ]
+        },
+        {
+          "group": "Natural Brand Buyers",
+          "cells": [
+            {
+              "label": "Natural Brand",
               "target": 350,
               "filled": 28,
               "needed": 322,
@@ -584,46 +615,15 @@
             {
               "label": "None of the above",
               "target": 650,
-              "filled": 53,
-              "needed": 597,
-              "fill_pct": 8.2,
+              "filled": 76,
+              "needed": 574,
+              "fill_pct": 11.7,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 597,
-              "open_to_max": 597
-            }
-          ]
-        },
-        {
-          "group": "Natural Brand Buyers",
-          "cells": [
-            {
-              "label": "Natural Brand",
-              "target": 350,
-              "filled": 23,
-              "needed": 327,
-              "fill_pct": 6.6,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 327,
-              "open_to_max": 327
-            },
-            {
-              "label": "None of the above",
-              "target": 650,
-              "filled": 58,
-              "needed": 592,
-              "fill_pct": 8.9,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 592,
-              "open_to_max": 592
+              "needed_to_min": 574,
+              "open_to_max": 574
             }
           ]
         }
@@ -632,8 +632,8 @@
     {
       "ref_name": "MIS-f5292",
       "target": 1000,
-      "filled": 667,
-      "fill_pct": 66.7,
+      "filled": 670,
+      "fill_pct": 67.0,
       "ir": "100",
       "loi": "2.5",
       "launch_date": "2026-12-09 18:28:54",
@@ -685,15 +685,15 @@
             {
               "label": "60 - 99",
               "target": 250,
-              "filled": 123,
-              "needed": 127,
-              "fill_pct": 49.2,
+              "filled": 126,
+              "needed": 124,
+              "fill_pct": 50.4,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 127,
-              "open_to_max": 127
+              "needed_to_min": 124,
+              "open_to_max": 124
             }
           ]
         }

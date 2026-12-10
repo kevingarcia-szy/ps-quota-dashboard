@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T13:28:48",
+  "last_updated": "2026-12-10T13:49:37",
   "mission_count": 10,
   "missions": [
     {
@@ -402,9 +402,9 @@
     {
       "ref_name": "MIS-4d1e4",
       "target": 500,
-      "filled": 232,
-      "fill_pct": 46.4,
-      "ir": "60.9",
+      "filled": 236,
+      "fill_pct": 47.2,
+      "ir": "61",
       "loi": "3",
       "launch_date": "2026-12-10 0:22:39",
       "oof": "12/24/2026",
@@ -414,9 +414,9 @@
     {
       "ref_name": "MIS-fd3ae",
       "target": 1000,
-      "filled": 918,
-      "fill_pct": 91.8,
-      "ir": "62.7",
+      "filled": 947,
+      "fill_pct": 94.7,
+      "ir": "63",
       "loi": "2",
       "launch_date": "2026-12-06 16:56:10",
       "oof": "12/20/2026",
@@ -482,9 +482,9 @@
     {
       "ref_name": "MIS-30713",
       "target": 250,
-      "filled": 32,
-      "fill_pct": 12.8,
-      "ir": "30.2",
+      "filled": 33,
+      "fill_pct": 13.2,
+      "ir": "30.8",
       "loi": "8.5",
       "launch_date": "2026-12-08 19:35:27",
       "oof": "12/22/2026",
@@ -569,9 +569,9 @@
     {
       "ref_name": "MIS-f1b4d",
       "target": 1000,
-      "filled": 519,
-      "fill_pct": 51.9,
-      "ir": "46.7",
+      "filled": 550,
+      "fill_pct": 55.0,
+      "ir": "46.8",
       "loi": "8",
       "launch_date": "2026-12-09 22:03:14",
       "oof": "12/23/2026",
@@ -583,28 +583,28 @@
             {
               "label": "Amazon Shoppers",
               "target": 350,
-              "filled": 172,
-              "needed": 178,
-              "fill_pct": 49.1,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 178,
-              "open_to_max": 178
-            },
-            {
-              "label": "None of the above",
-              "target": 650,
-              "filled": 342,
-              "needed": 308,
+              "filled": 184,
+              "needed": 166,
               "fill_pct": 52.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 308,
-              "open_to_max": 308
+              "needed_to_min": 166,
+              "open_to_max": 166
+            },
+            {
+              "label": "None of the above",
+              "target": 650,
+              "filled": 361,
+              "needed": 289,
+              "fill_pct": 55.5,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 289,
+              "open_to_max": 289
             }
           ]
         },
@@ -614,28 +614,28 @@
             {
               "label": "Natural Brand",
               "target": 350,
-              "filled": 138,
-              "needed": 212,
-              "fill_pct": 39.4,
+              "filled": 151,
+              "needed": 199,
+              "fill_pct": 43.1,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 212,
-              "open_to_max": 212
+              "needed_to_min": 199,
+              "open_to_max": 199
             },
             {
               "label": "None of the above",
               "target": 650,
-              "filled": 376,
-              "needed": 274,
-              "fill_pct": 57.8,
+              "filled": 394,
+              "needed": 256,
+              "fill_pct": 60.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 274,
-              "open_to_max": 274
+              "needed_to_min": 256,
+              "open_to_max": 256
             }
           ]
         }
@@ -644,13 +644,13 @@
     {
       "ref_name": "MIS-f5292",
       "target": 1000,
-      "filled": 690,
-      "fill_pct": 69.0,
-      "ir": "100",
+      "filled": 951,
+      "fill_pct": 95.1,
+      "ir": "99.9",
       "loi": "2.5",
       "launch_date": "2026-12-09 18:28:54",
       "oof": "1/8/2027",
-      "status": "watch",
+      "status": "on_track",
       "quotas": [
         {
           "group": "Age",
@@ -658,54 +658,54 @@
             {
               "label": "18 - 27",
               "target": 250,
-              "filled": 160,
-              "needed": 90,
-              "fill_pct": 64.0,
+              "filled": 221,
+              "needed": 29,
+              "fill_pct": 88.4,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 90,
-              "open_to_max": 90
+              "needed_to_min": 29,
+              "open_to_max": 29
             },
             {
               "label": "28 - 43",
               "target": 250,
-              "filled": 209,
-              "needed": 41,
-              "fill_pct": 83.6,
+              "filled": 250,
+              "needed": 0,
+              "fill_pct": 100.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 41,
-              "open_to_max": 41
+              "needed_to_min": 0,
+              "open_to_max": 0
             },
             {
               "label": "44 - 59",
               "target": 250,
-              "filled": 185,
-              "needed": 65,
-              "fill_pct": 74.0,
+              "filled": 245,
+              "needed": 5,
+              "fill_pct": 98.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 65,
-              "open_to_max": 65
+              "needed_to_min": 5,
+              "open_to_max": 5
             },
             {
               "label": "60 - 99",
               "target": 250,
-              "filled": 136,
-              "needed": 114,
-              "fill_pct": 54.4,
+              "filled": 235,
+              "needed": 15,
+              "fill_pct": 94.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 114,
-              "open_to_max": 114
+              "needed_to_min": 15,
+              "open_to_max": 15
             }
           ]
         }

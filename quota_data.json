@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-10T15:32:01",
-  "mission_count": 9,
+  "last_updated": "2026-12-10T15:52:11",
+  "mission_count": 8,
   "missions": [
     {
       "ref_name": "MIS-edb97",
@@ -402,9 +402,9 @@
     {
       "ref_name": "MIS-4d1e4",
       "target": 500,
-      "filled": 309,
-      "fill_pct": 61.8,
-      "ir": "59.1",
+      "filled": 313,
+      "fill_pct": 62.6,
+      "ir": "59",
       "loi": "3",
       "launch_date": "2026-12-10 0:22:39",
       "oof": "12/24/2026",
@@ -470,9 +470,9 @@
     {
       "ref_name": "MIS-30713",
       "target": 250,
-      "filled": 39,
-      "fill_pct": 15.6,
-      "ir": "32.2",
+      "filled": 47,
+      "fill_pct": 18.8,
+      "ir": "33.3",
       "loi": "8.5",
       "launch_date": "2026-12-08 19:35:27",
       "oof": "12/22/2026",
@@ -559,7 +559,7 @@
       "target": 1000,
       "filled": 597,
       "fill_pct": 59.7,
-      "ir": "47.3",
+      "ir": "47.2",
       "loi": "8",
       "launch_date": "2026-12-09 22:03:14",
       "oof": "12/24/2026",
@@ -624,76 +624,6 @@
               "max_target": 0,
               "needed_to_min": 222,
               "open_to_max": 222
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "ref_name": "MIS-f5292",
-      "target": 1000,
-      "filled": 987,
-      "fill_pct": 98.7,
-      "ir": "99.9",
-      "loi": "2.5",
-      "launch_date": "2026-12-09 18:28:54",
-      "oof": "1/8/2027",
-      "status": "on_track",
-      "quotas": [
-        {
-          "group": "Age",
-          "cells": [
-            {
-              "label": "18 - 27",
-              "target": 250,
-              "filled": 241,
-              "needed": 9,
-              "fill_pct": 96.4,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 9,
-              "open_to_max": 9
-            },
-            {
-              "label": "28 - 43",
-              "target": 250,
-              "filled": 250,
-              "needed": 0,
-              "fill_pct": 100.0,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 0,
-              "open_to_max": 0
-            },
-            {
-              "label": "44 - 59",
-              "target": 250,
-              "filled": 248,
-              "needed": 2,
-              "fill_pct": 99.2,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 2,
-              "open_to_max": 2
-            },
-            {
-              "label": "60 - 99",
-              "target": 250,
-              "filled": 248,
-              "needed": 2,
-              "fill_pct": 99.2,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 2,
-              "open_to_max": 2
             }
           ]
         }

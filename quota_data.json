@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T14:48:32",
-  "mission_count": 9,
+  "last_updated": "2026-12-11T15:09:11",
+  "mission_count": 11,
   "missions": [
     {
       "ref_name": "MIS-fd3ae",
@@ -183,9 +183,9 @@
     {
       "ref_name": "MIS-30713",
       "target": 250,
-      "filled": 223,
-      "fill_pct": 89.2,
-      "ir": "39.1",
+      "filled": 224,
+      "fill_pct": 89.6,
+      "ir": "39.2",
       "loi": "8.5",
       "launch_date": "2026-12-08 19:35:27",
       "oof": "12/22/2026",
@@ -272,7 +272,7 @@
       "target": 1000,
       "filled": 916,
       "fill_pct": 91.6,
-      "ir": "44",
+      "ir": "43.9",
       "loi": "8",
       "launch_date": "2026-12-09 22:03:14",
       "oof": "12/24/2026",
@@ -511,9 +511,9 @@
     {
       "ref_name": "MIS-b0ea2",
       "target": 1000,
-      "filled": 0,
-      "fill_pct": 0.0,
-      "ir": "0",
+      "filled": 1,
+      "fill_pct": 0.1,
+      "ir": "100",
       "loi": "4",
       "launch_date": "2026-12-11 18:53:43",
       "oof": "12/25/2026",
@@ -538,15 +538,15 @@
             {
               "label": "30 - 44",
               "target": 400,
-              "filled": 0,
-              "needed": 400,
-              "fill_pct": 0.0,
+              "filled": 1,
+              "needed": 399,
+              "fill_pct": 0.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 400,
-              "open_to_max": 400
+              "needed_to_min": 399,
+              "open_to_max": 399
             },
             {
               "label": "45 - 55",
@@ -569,15 +569,15 @@
             {
               "label": "Northeast",
               "target": 170,
-              "filled": 0,
-              "needed": 170,
-              "fill_pct": 0.0,
+              "filled": 1,
+              "needed": 169,
+              "fill_pct": 0.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 170,
-              "open_to_max": 170
+              "needed_to_min": 169,
+              "open_to_max": 169
             },
             {
               "label": "Midwest",
@@ -621,6 +621,30 @@
           ]
         }
       ]
+    },
+    {
+      "ref_name": "MIS-ae448",
+      "target": 1000,
+      "filled": 0,
+      "fill_pct": 0.0,
+      "ir": "0",
+      "loi": "8",
+      "launch_date": "2026-12-11 19:47:02",
+      "oof": "12/25/2026",
+      "status": "behind",
+      "quotas": []
+    },
+    {
+      "ref_name": "MIS-678aa",
+      "target": 1000,
+      "filled": 0,
+      "fill_pct": 0.0,
+      "ir": "0",
+      "loi": "7.5",
+      "launch_date": "2026-12-11 19:49:04",
+      "oof": "12/25/2026",
+      "status": "behind",
+      "quotas": []
     }
   ]
 }

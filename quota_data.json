@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T06:14:43",
+  "last_updated": "2026-12-14T06:35:39",
   "mission_count": 14,
   "missions": [
     {
@@ -717,9 +717,9 @@
     {
       "ref_name": "MIS-cc557",
       "target": 1000,
-      "filled": 985,
-      "fill_pct": 98.5,
-      "ir": "98",
+      "filled": 993,
+      "fill_pct": 99.3,
+      "ir": "97.9",
       "loi": "11",
       "launch_date": "2026-12-11 20:04:49",
       "oof": "12/25/2026",
@@ -731,15 +731,15 @@
             {
               "label": "Northeast | 18 - 29",
               "target": 60,
-              "filled": 58,
-              "needed": 2,
-              "fill_pct": 96.7,
+              "filled": 59,
+              "needed": 1,
+              "fill_pct": 98.3,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 2,
-              "open_to_max": 2
+              "needed_to_min": 1,
+              "open_to_max": 1
             },
             {
               "label": "Northeast | 30 - 44",
@@ -757,15 +757,15 @@
             {
               "label": "Northeast | 45 - 55",
               "target": 50,
-              "filled": 49,
-              "needed": 1,
-              "fill_pct": 98.0,
+              "filled": 50,
+              "needed": 0,
+              "fill_pct": 100.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 1,
-              "open_to_max": 1
+              "needed_to_min": 0,
+              "open_to_max": 0
             },
             {
               "label": "Midwest | 18 - 29",
@@ -796,28 +796,28 @@
             {
               "label": "Midwest | 45 - 55",
               "target": 60,
-              "filled": 59,
+              "filled": 60,
+              "needed": 0,
+              "fill_pct": 100.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "South | 18 - 29",
+              "target": 130,
+              "filled": 129,
               "needed": 1,
-              "fill_pct": 98.3,
+              "fill_pct": 99.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
               "needed_to_min": 1,
               "open_to_max": 1
-            },
-            {
-              "label": "South | 18 - 29",
-              "target": 130,
-              "filled": 128,
-              "needed": 2,
-              "fill_pct": 98.5,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 2,
-              "open_to_max": 2
             },
             {
               "label": "South | 30 - 44",
@@ -848,28 +848,28 @@
             {
               "label": "West | 18 - 29",
               "target": 80,
-              "filled": 69,
-              "needed": 11,
-              "fill_pct": 86.2,
+              "filled": 71,
+              "needed": 9,
+              "fill_pct": 88.8,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 11,
-              "open_to_max": 11
+              "needed_to_min": 9,
+              "open_to_max": 9
             },
             {
               "label": "West | 30 - 44",
               "target": 90,
-              "filled": 87,
-              "needed": 3,
-              "fill_pct": 96.7,
+              "filled": 89,
+              "needed": 1,
+              "fill_pct": 98.9,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 3,
-              "open_to_max": 3
+              "needed_to_min": 1,
+              "open_to_max": 1
             },
             {
               "label": "West | 45 - 55",
@@ -891,8 +891,8 @@
     {
       "ref_name": "MIS-daf85",
       "target": 1000,
-      "filled": 911,
-      "fill_pct": 91.1,
+      "filled": 914,
+      "fill_pct": 91.4,
       "ir": "83.9",
       "loi": "5",
       "launch_date": "2026-12-11 21:36:55",
@@ -905,15 +905,15 @@
             {
               "label": "Female | 18 - 24",
               "target": 290,
-              "filled": 250,
-              "needed": 40,
-              "fill_pct": 86.2,
+              "filled": 251,
+              "needed": 39,
+              "fill_pct": 86.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 40,
-              "open_to_max": 40
+              "needed_to_min": 39,
+              "open_to_max": 39
             },
             {
               "label": "Female | 25 - 29",
@@ -931,15 +931,15 @@
             {
               "label": "Male | 18 - 24",
               "target": 300,
-              "filled": 245,
-              "needed": 55,
-              "fill_pct": 81.7,
+              "filled": 247,
+              "needed": 53,
+              "fill_pct": 82.3,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 55,
-              "open_to_max": 55
+              "needed_to_min": 53,
+              "open_to_max": 53
             },
             {
               "label": "Male | 25 - 29",
@@ -961,8 +961,8 @@
     {
       "ref_name": "MIS-ae448",
       "target": 1000,
-      "filled": 998,
-      "fill_pct": 99.8,
+      "filled": 1000,
+      "fill_pct": 100.0,
       "ir": "82.4",
       "loi": "8",
       "launch_date": "2026-12-11 19:47:02",
@@ -985,8 +985,8 @@
     {
       "ref_name": "MIS-2651e",
       "target": 1000,
-      "filled": 948,
-      "fill_pct": 94.8,
+      "filled": 957,
+      "fill_pct": 95.7,
       "ir": "74.8",
       "loi": "14",
       "launch_date": "2026-12-11 20:55:15",
@@ -997,13 +997,13 @@
     {
       "ref_name": "MIS-291ca",
       "target": 1000,
-      "filled": 499,
-      "fill_pct": 49.9,
-      "ir": "72.4",
+      "filled": 500,
+      "fill_pct": 50.0,
+      "ir": "72.5",
       "loi": "12",
       "launch_date": "2026-12-11 20:55:59",
       "oof": "12/28/2026",
-      "status": "behind",
+      "status": "watch",
       "quotas": []
     }
   ]

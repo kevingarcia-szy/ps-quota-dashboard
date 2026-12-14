@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T12:47:54",
-  "mission_count": 9,
+  "last_updated": "2026-12-14T13:08:32",
+  "mission_count": 10,
   "missions": [
     {
       "ref_name": "MIS-b0f76",
@@ -699,6 +699,63 @@
       "oof": "12/28/2026",
       "status": "watch",
       "quotas": []
+    },
+    {
+      "ref_name": "MIS-694fe",
+      "target": 1000,
+      "filled": 0,
+      "fill_pct": 0.0,
+      "ir": "0",
+      "loi": "13",
+      "launch_date": "2026-12-14 17:47:37",
+      "oof": "12/20/2026",
+      "status": "behind",
+      "quotas": [
+        {
+          "group": "LIV Usage",
+          "cells": [
+            {
+              "label": "Current Users",
+              "target": 400,
+              "filled": 0,
+              "needed": 400,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 400,
+              "open_to_max": 400
+            },
+            {
+              "label": "Lapsed LIV / Never Users",
+              "target": 600,
+              "filled": 0,
+              "needed": 600,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 600,
+              "open_to_max": 600
+            },
+            {
+              "label": "None of the above",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": true,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            }
+          ]
+        }
+      ]
     }
   ]
 }

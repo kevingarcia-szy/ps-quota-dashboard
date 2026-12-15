@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14T21:42:25",
-  "mission_count": 15,
+  "last_updated": "2026-12-14T22:03:13",
+  "mission_count": 14,
   "missions": [
     {
       "ref_name": "MIS-b0f76",
@@ -246,8 +246,8 @@
     {
       "ref_name": "MIS-b0ea2",
       "target": 1000,
-      "filled": 865,
-      "fill_pct": 86.5,
+      "filled": 866,
+      "fill_pct": 86.6,
       "ir": "38.1",
       "loi": "4",
       "launch_date": "2026-12-11 18:53:43",
@@ -814,9 +814,9 @@
     {
       "ref_name": "MIS-0b1cc",
       "target": 1000,
-      "filled": 182,
-      "fill_pct": 18.2,
-      "ir": "35.3",
+      "filled": 197,
+      "fill_pct": 19.7,
+      "ir": "35.6",
       "loi": "7.5",
       "launch_date": "2026-12-14 19:35:39",
       "oof": "12/28/2026",
@@ -828,54 +828,54 @@
             {
               "label": "Female | 18 - 29",
               "target": 215,
-              "filled": 48,
-              "needed": 167,
-              "fill_pct": 22.3,
+              "filled": 51,
+              "needed": 164,
+              "fill_pct": 23.7,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 167,
-              "open_to_max": 167
+              "needed_to_min": 164,
+              "open_to_max": 164
             },
             {
               "label": "Female | 30 - 45",
               "target": 280,
-              "filled": 39,
-              "needed": 241,
-              "fill_pct": 13.9,
+              "filled": 43,
+              "needed": 237,
+              "fill_pct": 15.4,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 241,
-              "open_to_max": 241
+              "needed_to_min": 237,
+              "open_to_max": 237
             },
             {
               "label": "Male | 18 - 29",
               "target": 225,
-              "filled": 39,
-              "needed": 186,
-              "fill_pct": 17.3,
+              "filled": 41,
+              "needed": 184,
+              "fill_pct": 18.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 186,
-              "open_to_max": 186
+              "needed_to_min": 184,
+              "open_to_max": 184
             },
             {
               "label": "Male | 30 - 45",
               "target": 280,
-              "filled": 56,
-              "needed": 224,
-              "fill_pct": 20.0,
+              "filled": 62,
+              "needed": 218,
+              "fill_pct": 22.1,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 224,
-              "open_to_max": 224
+              "needed_to_min": 218,
+              "open_to_max": 218
             }
           ]
         }
@@ -992,71 +992,14 @@
     {
       "ref_name": "MIS-291ca",
       "target": 1000,
-      "filled": 525,
-      "fill_pct": 52.5,
+      "filled": 526,
+      "fill_pct": 52.6,
       "ir": "72.2",
       "loi": "12",
       "launch_date": "2026-12-11 20:55:59",
       "oof": "12/28/2026",
       "status": "watch",
       "quotas": []
-    },
-    {
-      "ref_name": "MIS-694fe",
-      "target": 1000,
-      "filled": 1074,
-      "fill_pct": 107.4,
-      "ir": "52.9",
-      "loi": "13",
-      "launch_date": "2026-12-14 17:47:37",
-      "oof": "12/20/2026",
-      "status": "on_track",
-      "quotas": [
-        {
-          "group": "LIV Usage",
-          "cells": [
-            {
-              "label": "Current Users",
-              "target": 400,
-              "filled": 478,
-              "needed": 0,
-              "fill_pct": 119.5,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 0,
-              "open_to_max": 0
-            },
-            {
-              "label": "Lapsed LIV / Never Users",
-              "target": 600,
-              "filled": 597,
-              "needed": 3,
-              "fill_pct": 99.5,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 3,
-              "open_to_max": 3
-            },
-            {
-              "label": "None of the above",
-              "target": 0,
-              "filled": 0,
-              "needed": 0,
-              "fill_pct": 0,
-              "is_paused": true,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 0,
-              "open_to_max": 0
-            }
-          ]
-        }
-      ]
     },
     {
       "ref_name": "MIS-c211d",

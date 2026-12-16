@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-15T19:20:11",
-  "mission_count": 14,
+  "last_updated": "2026-12-15T19:43:42",
+  "mission_count": 10,
   "missions": [
     {
       "ref_name": "MIS-b0f76",
@@ -51,7 +51,7 @@
       "target": 1000,
       "filled": 969,
       "fill_pct": 96.9,
-      "ir": "35.8",
+      "ir": "35.7",
       "loi": "8",
       "launch_date": "2026-12-09 22:03:14",
       "oof": "12/28/2026",
@@ -258,8 +258,8 @@
     {
       "ref_name": "MIS-291ca",
       "target": 1000,
-      "filled": 828,
-      "fill_pct": 82.8,
+      "filled": 847,
+      "fill_pct": 84.7,
       "ir": "72.1",
       "loi": "12",
       "launch_date": "2026-12-11 20:55:59",
@@ -340,13 +340,13 @@
     {
       "ref_name": "MIS-6dcdc",
       "target": 1000,
-      "filled": 767,
-      "fill_pct": 76.7,
-      "ir": "42.1",
+      "filled": 809,
+      "fill_pct": 80.9,
+      "ir": "42.5",
       "loi": "7.5",
       "launch_date": "2026-12-14 19:31:35",
       "oof": "12/28/2026",
-      "status": "watch",
+      "status": "on_track",
       "quotas": [
         {
           "group": "Gender x Age",
@@ -367,41 +367,41 @@
             {
               "label": "Female | 30 - 45",
               "target": 280,
-              "filled": 211,
-              "needed": 69,
-              "fill_pct": 75.4,
+              "filled": 225,
+              "needed": 55,
+              "fill_pct": 80.4,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 69,
-              "open_to_max": 69
+              "needed_to_min": 55,
+              "open_to_max": 55
             },
             {
               "label": "Male | 18 - 29",
               "target": 225,
-              "filled": 137,
-              "needed": 88,
-              "fill_pct": 60.9,
+              "filled": 146,
+              "needed": 79,
+              "fill_pct": 64.9,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 88,
-              "open_to_max": 88
+              "needed_to_min": 79,
+              "open_to_max": 79
             },
             {
               "label": "Male | 30 - 45",
               "target": 280,
-              "filled": 206,
-              "needed": 74,
-              "fill_pct": 73.6,
+              "filled": 222,
+              "needed": 58,
+              "fill_pct": 79.3,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 74,
-              "open_to_max": 74
+              "needed_to_min": 58,
+              "open_to_max": 58
             }
           ]
         }
@@ -480,9 +480,9 @@
     {
       "ref_name": "MIS-18d61",
       "target": 1000,
-      "filled": 209,
-      "fill_pct": 20.9,
-      "ir": "44.6",
+      "filled": 212,
+      "fill_pct": 21.2,
+      "ir": "44.1",
       "loi": "7.5",
       "launch_date": "2026-12-14 19:34:44",
       "oof": "12/28/2026",
@@ -494,28 +494,28 @@
             {
               "label": "Female | 18 - 29",
               "target": 215,
-              "filled": 38,
-              "needed": 177,
-              "fill_pct": 17.7,
+              "filled": 42,
+              "needed": 173,
+              "fill_pct": 19.5,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 177,
-              "open_to_max": 177
+              "needed_to_min": 173,
+              "open_to_max": 173
             },
             {
               "label": "Female | 30 - 45",
               "target": 280,
-              "filled": 63,
-              "needed": 217,
-              "fill_pct": 22.5,
+              "filled": 64,
+              "needed": 216,
+              "fill_pct": 22.9,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 217,
-              "open_to_max": 217
+              "needed_to_min": 216,
+              "open_to_max": 216
             },
             {
               "label": "Male | 18 - 29",
@@ -552,7 +552,7 @@
       "target": 1000,
       "filled": 799,
       "fill_pct": 79.9,
-      "ir": "41.3",
+      "ir": "41.2",
       "loi": "7.5",
       "launch_date": "2026-12-14 19:35:39",
       "oof": "12/28/2026",
@@ -616,150 +616,6 @@
           ]
         }
       ]
-    },
-    {
-      "ref_name": "MIS-8f1ad",
-      "target": 800,
-      "filled": 764,
-      "fill_pct": 95.5,
-      "ir": "65.9",
-      "loi": "7",
-      "launch_date": "2026-12-15 14:09:51",
-      "oof": "12/29/2026",
-      "status": "on_track",
-      "quotas": [
-        {
-          "group": "Gender",
-          "cells": [
-            {
-              "label": "Female",
-              "target": 400,
-              "filled": 399,
-              "needed": 1,
-              "fill_pct": 99.8,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 1,
-              "open_to_max": 1
-            },
-            {
-              "label": "Male",
-              "target": 400,
-              "filled": 364,
-              "needed": 36,
-              "fill_pct": 91.0,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 36,
-              "open_to_max": 36
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "ref_name": "MIS-23012",
-      "target": 800,
-      "filled": 632,
-      "fill_pct": 79.0,
-      "ir": "48.3",
-      "loi": "4.5",
-      "launch_date": "2026-12-15 14:10:50",
-      "oof": "12/29/2026",
-      "status": "watch",
-      "quotas": [
-        {
-          "group": "Gender",
-          "cells": [
-            {
-              "label": "Female",
-              "target": 400,
-              "filled": 396,
-              "needed": 4,
-              "fill_pct": 99.0,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 4,
-              "open_to_max": 4
-            },
-            {
-              "label": "Male",
-              "target": 400,
-              "filled": 235,
-              "needed": 165,
-              "fill_pct": 58.8,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 165,
-              "open_to_max": 165
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "ref_name": "MIS-d1a0c",
-      "target": 800,
-      "filled": 675,
-      "fill_pct": 84.4,
-      "ir": "70",
-      "loi": "10.5",
-      "launch_date": "2026-12-15 14:11:59",
-      "oof": "12/29/2026",
-      "status": "on_track",
-      "quotas": [
-        {
-          "group": "Gender",
-          "cells": [
-            {
-              "label": "Female",
-              "target": 400,
-              "filled": 402,
-              "needed": 0,
-              "fill_pct": 100.5,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 0,
-              "open_to_max": 0
-            },
-            {
-              "label": "Male",
-              "target": 400,
-              "filled": 272,
-              "needed": 128,
-              "fill_pct": 68.0,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 128,
-              "open_to_max": 128
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "ref_name": "MIS-06410",
-      "target": 500,
-      "filled": 0,
-      "fill_pct": 0.0,
-      "ir": "0",
-      "loi": "7",
-      "launch_date": "2026-12-15 23:54:44",
-      "oof": "12/29/2026",
-      "status": "behind",
-      "quotas": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-17T14:32:04",
-  "mission_count": 13,
+  "last_updated": "2026-12-17T14:53:20",
+  "mission_count": 14,
   "missions": [
     {
       "ref_name": "MIS-b0f76",
@@ -463,9 +463,9 @@
     {
       "ref_name": "MIS-9c16a",
       "target": 1000,
-      "filled": 861,
-      "fill_pct": 86.1,
-      "ir": "64",
+      "filled": 898,
+      "fill_pct": 89.8,
+      "ir": "64.1",
       "loi": "1.5",
       "launch_date": "2026-12-17 16:57:58",
       "oof": "12/31/2026",
@@ -490,44 +490,57 @@
             {
               "label": "18 - 24 | Male",
               "target": 130,
-              "filled": 54,
-              "needed": 76,
-              "fill_pct": 41.5,
+              "filled": 60,
+              "needed": 70,
+              "fill_pct": 46.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 76,
-              "open_to_max": 76
+              "needed_to_min": 70,
+              "open_to_max": 70
             },
             {
               "label": "25 - 34 | Female",
               "target": 190,
-              "filled": 187,
-              "needed": 3,
-              "fill_pct": 98.4,
+              "filled": 188,
+              "needed": 2,
+              "fill_pct": 98.9,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 3,
-              "open_to_max": 3
+              "needed_to_min": 2,
+              "open_to_max": 2
             },
             {
               "label": "25 - 34 | Male",
               "target": 190,
-              "filled": 140,
-              "needed": 50,
-              "fill_pct": 73.7,
+              "filled": 164,
+              "needed": 26,
+              "fill_pct": 86.3,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 50,
-              "open_to_max": 50
+              "needed_to_min": 26,
+              "open_to_max": 26
             },
             {
               "label": "35 - 44 | Female",
+              "target": 180,
+              "filled": 180,
+              "needed": 0,
+              "fill_pct": 100.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "35 - 44 | Male",
               "target": 180,
               "filled": 175,
               "needed": 5,
@@ -538,19 +551,6 @@
               "max_target": 0,
               "needed_to_min": 5,
               "open_to_max": 5
-            },
-            {
-              "label": "35 - 44 | Male",
-              "target": 180,
-              "filled": 174,
-              "needed": 6,
-              "fill_pct": 96.7,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 6,
-              "open_to_max": 6
             }
           ]
         }
@@ -603,9 +603,9 @@
     {
       "ref_name": "MIS-a70be",
       "target": 500,
-      "filled": 205,
-      "fill_pct": 41.0,
-      "ir": "30",
+      "filled": 207,
+      "fill_pct": 41.4,
+      "ir": "30.2",
       "loi": "4",
       "launch_date": "2026-12-16 14:46:31",
       "oof": "12/30/2026",
@@ -669,28 +669,28 @@
             {
               "label": "55 - 64",
               "target": 85,
-              "filled": 51,
-              "needed": 34,
-              "fill_pct": 60.0,
+              "filled": 52,
+              "needed": 33,
+              "fill_pct": 61.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 34,
-              "open_to_max": 34
+              "needed_to_min": 33,
+              "open_to_max": 33
             },
             {
               "label": "65 - 99",
               "target": 165,
-              "filled": 76,
-              "needed": 89,
-              "fill_pct": 46.1,
+              "filled": 77,
+              "needed": 88,
+              "fill_pct": 46.7,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 89,
-              "open_to_max": 89
+              "needed_to_min": 88,
+              "open_to_max": 88
             }
           ]
         },
@@ -700,28 +700,28 @@
             {
               "label": "Female",
               "target": 255,
-              "filled": 94,
-              "needed": 161,
-              "fill_pct": 36.9,
+              "filled": 95,
+              "needed": 160,
+              "fill_pct": 37.3,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 161,
-              "open_to_max": 161
+              "needed_to_min": 160,
+              "open_to_max": 160
             },
             {
               "label": "Male",
               "target": 245,
-              "filled": 110,
-              "needed": 135,
-              "fill_pct": 44.9,
+              "filled": 111,
+              "needed": 134,
+              "fill_pct": 45.3,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 135,
-              "open_to_max": 135
+              "needed_to_min": 134,
+              "open_to_max": 134
             }
           ]
         },
@@ -731,15 +731,15 @@
             {
               "label": "Under $25,000",
               "target": 50,
-              "filled": 49,
-              "needed": 1,
-              "fill_pct": 98.0,
+              "filled": 50,
+              "needed": 0,
+              "fill_pct": 100.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 1,
-              "open_to_max": 1
+              "needed_to_min": 0,
+              "open_to_max": 0
             },
             {
               "label": "$25,000 - $34,999",
@@ -796,15 +796,15 @@
             {
               "label": "$75,000 - $99,999",
               "target": 50,
-              "filled": 19,
-              "needed": 31,
-              "fill_pct": 38.0,
+              "filled": 20,
+              "needed": 30,
+              "fill_pct": 40.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 31,
-              "open_to_max": 31
+              "needed_to_min": 30,
+              "open_to_max": 30
             },
             {
               "label": "$100,000 - $149,999",
@@ -866,15 +866,15 @@
             {
               "label": "Midwest",
               "target": 80,
-              "filled": 35,
-              "needed": 45,
-              "fill_pct": 43.8,
+              "filled": 37,
+              "needed": 43,
+              "fill_pct": 46.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 45,
-              "open_to_max": 45
+              "needed_to_min": 43,
+              "open_to_max": 43
             },
             {
               "label": "South",
@@ -909,9 +909,9 @@
     {
       "ref_name": "MIS-e2f34",
       "target": 500,
-      "filled": 28,
-      "fill_pct": 5.6,
-      "ir": "34.2",
+      "filled": 29,
+      "fill_pct": 5.8,
+      "ir": "33.7",
       "loi": "4",
       "launch_date": "2026-12-16 20:50:41",
       "oof": "12/30/2026",
@@ -988,15 +988,15 @@
             {
               "label": "35-54 | Male",
               "target": 100,
-              "filled": 9,
-              "needed": 91,
-              "fill_pct": 9.0,
+              "filled": 10,
+              "needed": 90,
+              "fill_pct": 10.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 91,
-              "open_to_max": 91
+              "needed_to_min": 90,
+              "open_to_max": 90
             },
             {
               "label": "55-65 | Female",
@@ -1153,14 +1153,403 @@
     {
       "ref_name": "MIS-782bc",
       "target": 600,
-      "filled": 101,
-      "fill_pct": 16.8,
-      "ir": "86.3",
+      "filled": 143,
+      "fill_pct": 23.8,
+      "ir": "87.2",
       "loi": "4",
       "launch_date": "2026-12-17 17:50:57",
       "oof": "12/20/2026",
       "status": "behind",
       "quotas": []
+    },
+    {
+      "ref_name": "Skinification of the body survey",
+      "target": 1000,
+      "filled": 0,
+      "fill_pct": 0.0,
+      "ir": "0",
+      "loi": "8",
+      "launch_date": "2026-12-17 19:41:52",
+      "oof": "12/31/2026",
+      "status": "behind",
+      "quotas": [
+        {
+          "group": "Age",
+          "cells": [
+            {
+              "label": "18 - 44",
+              "target": 700,
+              "filled": 0,
+              "needed": 700,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 700,
+              "open_to_max": 700
+            },
+            {
+              "label": "45 - 99",
+              "target": 300,
+              "filled": 0,
+              "needed": 300,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 300,
+              "open_to_max": 300
+            }
+          ]
+        },
+        {
+          "group": "Are you of Hispanic or Latino origin?",
+          "cells": [
+            {
+              "label": "Yes",
+              "target": 200,
+              "filled": 0,
+              "needed": 200,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 200,
+              "open_to_max": 200
+            },
+            {
+              "label": "No",
+              "target": 800,
+              "filled": 0,
+              "needed": 800,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 800,
+              "open_to_max": 800
+            }
+          ]
+        },
+        {
+          "group": "Gender",
+          "cells": [
+            {
+              "label": "Female",
+              "target": 700,
+              "filled": 0,
+              "needed": 700,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 700,
+              "open_to_max": 700
+            },
+            {
+              "label": "Male",
+              "target": 300,
+              "filled": 0,
+              "needed": 300,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 300,
+              "open_to_max": 300
+            }
+          ]
+        },
+        {
+          "group": "Which of the following best describes your race/ethnicity",
+          "cells": [
+            {
+              "label": "Black",
+              "target": 300,
+              "filled": 0,
+              "needed": 300,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 300,
+              "open_to_max": 300
+            },
+            {
+              "label": "White",
+              "target": 500,
+              "filled": 0,
+              "needed": 500,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 500,
+              "open_to_max": 500
+            },
+            {
+              "label": "Asian",
+              "target": 150,
+              "filled": 0,
+              "needed": 150,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 150,
+              "open_to_max": 150
+            },
+            {
+              "label": "American Indian / Alaska Native",
+              "target": 50,
+              "filled": 0,
+              "needed": 50,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 50,
+              "open_to_max": 50
+            },
+            {
+              "label": "Other",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            }
+          ]
+        },
+        {
+          "group": "Which of the following retailers have purchased skincare for yourself in the past 6 months?",
+          "cells": [
+            {
+              "label": "Costco",
+              "target": 100,
+              "filled": 0,
+              "needed": 100,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 100,
+              "open_to_max": 100
+            },
+            {
+              "label": "BJs",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "Sam's Club",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "Walmart",
+              "target": 200,
+              "filled": 0,
+              "needed": 200,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 200,
+              "open_to_max": 200
+            },
+            {
+              "label": "Target",
+              "target": 200,
+              "filled": 0,
+              "needed": 200,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 200,
+              "open_to_max": 200
+            },
+            {
+              "label": "Sephora",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "Ulta",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "Walgreens / Duane Reade",
+              "target": 50,
+              "filled": 0,
+              "needed": 50,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 50,
+              "open_to_max": 50
+            },
+            {
+              "label": "CVS",
+              "target": 50,
+              "filled": 0,
+              "needed": 50,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 50,
+              "open_to_max": 50
+            },
+            {
+              "label": "Department Store",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "Dollar Store (Dollar General, Family Dollar, Dollar Tree etc.)",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "Amazon",
+              "target": 400,
+              "filled": 0,
+              "needed": 400,
+              "fill_pct": 0.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 400,
+              "open_to_max": 400
+            },
+            {
+              "label": "Grocery Store",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "Blue Mercury",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "Other",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "None of the above",
+              "target": 0,
+              "filled": 0,
+              "needed": 0,
+              "fill_pct": 0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            }
+          ]
+        }
+      ]
     }
   ]
 }

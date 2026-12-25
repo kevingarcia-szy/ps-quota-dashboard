@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T05:05:00",
+  "last_updated": "2026-12-25T05:23:44",
   "mission_count": 13,
   "missions": [
     {
@@ -1090,9 +1090,9 @@
     {
       "ref_name": "MIS-56fc5",
       "target": 1000,
-      "filled": 150,
-      "fill_pct": 15.0,
-      "ir": "76.1",
+      "filled": 152,
+      "fill_pct": 15.2,
+      "ir": "76.4",
       "loi": "6.5",
       "launch_date": "2026-12-23 21:03:45",
       "oof": "1/6/2027",
@@ -1130,28 +1130,28 @@
             {
               "label": "26 - 30",
               "target": 250,
-              "filled": 32,
-              "needed": 218,
-              "fill_pct": 12.8,
+              "filled": 33,
+              "needed": 217,
+              "fill_pct": 13.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 218,
-              "open_to_max": 218
+              "needed_to_min": 217,
+              "open_to_max": 217
             },
             {
               "label": "31 - 40",
               "target": 250,
-              "filled": 74,
-              "needed": 176,
-              "fill_pct": 29.6,
+              "filled": 75,
+              "needed": 175,
+              "fill_pct": 30.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 176,
-              "open_to_max": 176
+              "needed_to_min": 175,
+              "open_to_max": 175
             }
           ]
         },
@@ -1160,19 +1160,6 @@
           "cells": [
             {
               "label": "Female",
-              "target": 500,
-              "filled": 74,
-              "needed": 426,
-              "fill_pct": 14.8,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 426,
-              "open_to_max": 426
-            },
-            {
-              "label": "Male",
               "target": 500,
               "filled": 75,
               "needed": 425,
@@ -1183,6 +1170,19 @@
               "max_target": 0,
               "needed_to_min": 425,
               "open_to_max": 425
+            },
+            {
+              "label": "Male",
+              "target": 500,
+              "filled": 76,
+              "needed": 424,
+              "fill_pct": 15.2,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 424,
+              "open_to_max": 424
             }
           ]
         }

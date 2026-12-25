@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T01:19:57",
+  "last_updated": "2026-12-25T01:38:43",
   "mission_count": 13,
   "missions": [
     {
@@ -1090,9 +1090,9 @@
     {
       "ref_name": "MIS-56fc5",
       "target": 1000,
-      "filled": 132,
-      "fill_pct": 13.2,
-      "ir": "75",
+      "filled": 134,
+      "fill_pct": 13.4,
+      "ir": "74.9",
       "loi": "6.5",
       "launch_date": "2026-12-23 21:03:45",
       "oof": "1/6/2027",
@@ -1143,15 +1143,15 @@
             {
               "label": "31 - 40",
               "target": 250,
-              "filled": 67,
-              "needed": 183,
-              "fill_pct": 26.8,
+              "filled": 69,
+              "needed": 181,
+              "fill_pct": 27.6,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 183,
-              "open_to_max": 183
+              "needed_to_min": 181,
+              "open_to_max": 181
             }
           ]
         },
@@ -1160,6 +1160,19 @@
           "cells": [
             {
               "label": "Female",
+              "target": 500,
+              "filled": 67,
+              "needed": 433,
+              "fill_pct": 13.4,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 433,
+              "open_to_max": 433
+            },
+            {
+              "label": "Male",
               "target": 500,
               "filled": 66,
               "needed": 434,
@@ -1170,19 +1183,6 @@
               "max_target": 0,
               "needed_to_min": 434,
               "open_to_max": 434
-            },
-            {
-              "label": "Male",
-              "target": 500,
-              "filled": 65,
-              "needed": 435,
-              "fill_pct": 13.0,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 435,
-              "open_to_max": 435
             }
           ]
         }
@@ -1191,8 +1191,8 @@
     {
       "ref_name": "MIS-2906f",
       "target": 1000,
-      "filled": 856,
-      "fill_pct": 85.6,
+      "filled": 860,
+      "fill_pct": 86.0,
       "ir": "59.7",
       "loi": "20",
       "launch_date": "2026-12-23 19:16:15",
@@ -1231,41 +1231,41 @@
             {
               "label": "25\u201329",
               "target": 250,
-              "filled": 232,
-              "needed": 18,
-              "fill_pct": 92.8,
+              "filled": 233,
+              "needed": 17,
+              "fill_pct": 93.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 18,
-              "open_to_max": 18
+              "needed_to_min": 17,
+              "open_to_max": 17
             },
             {
               "label": "30\u201334",
               "target": 250,
-              "filled": 228,
-              "needed": 22,
-              "fill_pct": 91.2,
+              "filled": 230,
+              "needed": 20,
+              "fill_pct": 92.0,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 22,
-              "open_to_max": 22
+              "needed_to_min": 20,
+              "open_to_max": 20
             },
             {
               "label": "35\u201345",
               "target": 250,
-              "filled": 212,
-              "needed": 38,
-              "fill_pct": 84.8,
+              "filled": 213,
+              "needed": 37,
+              "fill_pct": 85.2,
               "is_paused": false,
               "is_range": false,
               "min_target": 0,
               "max_target": 0,
-              "needed_to_min": 38,
-              "open_to_max": 38
+              "needed_to_min": 37,
+              "open_to_max": 37
             },
             {
               "label": "46 or older",

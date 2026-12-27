@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T10:39:38",
+  "last_updated": "2026-12-27T10:58:21",
   "mission_count": 12,
   "missions": [
     {
@@ -1165,9 +1165,9 @@
     {
       "ref_name": "MIS-30910",
       "target": 1000,
-      "filled": 951,
-      "fill_pct": 95.1,
-      "ir": "61",
+      "filled": 996,
+      "fill_pct": 99.6,
+      "ir": "60",
       "loi": "16",
       "launch_date": "2026-12-23 22:00:31",
       "oof": "1/22/2027",
@@ -1205,6 +1205,32 @@
             {
               "label": "25\u201329",
               "target": 250,
+              "filled": 254,
+              "needed": 0,
+              "fill_pct": 101.6,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "30\u201334",
+              "target": 250,
+              "filled": 255,
+              "needed": 0,
+              "fill_pct": 102.0,
+              "is_paused": false,
+              "is_range": false,
+              "min_target": 0,
+              "max_target": 0,
+              "needed_to_min": 0,
+              "open_to_max": 0
+            },
+            {
+              "label": "35\u201345",
+              "target": 250,
               "filled": 237,
               "needed": 13,
               "fill_pct": 94.8,
@@ -1214,32 +1240,6 @@
               "max_target": 0,
               "needed_to_min": 13,
               "open_to_max": 13
-            },
-            {
-              "label": "30\u201334",
-              "target": 250,
-              "filled": 242,
-              "needed": 8,
-              "fill_pct": 96.8,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 8,
-              "open_to_max": 8
-            },
-            {
-              "label": "35\u201345",
-              "target": 250,
-              "filled": 222,
-              "needed": 28,
-              "fill_pct": 88.8,
-              "is_paused": false,
-              "is_range": false,
-              "min_target": 0,
-              "max_target": 0,
-              "needed_to_min": 28,
-              "open_to_max": 28
             },
             {
               "label": "46 or older",
